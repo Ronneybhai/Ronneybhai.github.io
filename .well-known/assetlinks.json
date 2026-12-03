@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.pulse.dashboard",
+      "sha256_cert_fingerprints": [
+        "16:51:66:70:0D:D0:EB:29:24:9E:4D:B3:D3:9B:7F:8E:CB:D4:9B:96:CB:9A:35:E9:4D:58:E4:1D:53:7C:DE:2A"
+      ]
+    }
+  }
+]
